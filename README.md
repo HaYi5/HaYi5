@@ -1,6 +1,7 @@
 ## Hi there 👋 I'm HaI
 
 Welcome to my GitHub!
+
 I’m committed to developing my skills step by step until I become an IT expert
 <!--
 **HaYi5/HaYi5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
